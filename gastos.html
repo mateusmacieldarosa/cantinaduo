@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CantinaControl</title>
+    <link rel="stylesheet" href="gastos.css">
+</head>
+
+<body>
+
+    <div class="menu-div">
+        <div class="search-easy">
+
+            <a href="vendas.html" class="seta-menu" aria-label="Ir para Vendas">←</a>
+
+            <div class="easy1">
+                <div>Dashboard</div>
+            </div>
+
+            <div class="easy2">
+                <div>Produtos</div>
+            </div>
+
+            <div class="easy3">
+                <div>Vendas</div>
+            </div>
+
+            <div class="easy4" id="choosed-one">
+                <div>Gastos</div>
+            </div>
+
+            <a href="tiaadri.html" class="seta-menu" aria-label="Ir para Dashboard">→</a>
+
+            <div id="titulo">
+                CantinaControl
+            </div>
+
+            <div id="versao">V1.0</div>
+
+        </div>
+    </div>
+
+    <div class="divdireito">
+
+        <div class="divcima">
+
+            <div class="menu">
+                <div id="div1"></div>
+                <div id="div2"></div>
+                <div id="div3"></div>
+            </div>
+
+            <div>
+                <div id="botaodireito">
+                    <p id="produtomais">+ Gastos</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="tabela-cabecalho">
+            <span>Nome do gasto</span>
+            <span>Custo</span>
+            <span>Tipo</span>
+            <span>Status</span>
+            <span class="col-ver">Ver Observações</span>
+        </div>
+
+        <div id="meio">
+            <div class="linha-gasto">
+                <input type="text" class="campo">
+
+                <input type="text" class="campo">
+
+                <select class="status-select">
+                    <option value="" selected></option>
+                    <option>Fixo</option>
+                    <option>Variável</option>
+                </select>
+
+                <select class="status-select">
+                    <option value="" selected></option>
+                    <option>Pago</option>
+                    <option>Pendente</option>
+                </select>
+
+                <button type="button" class="btn-produtos">Observação</button>
+            </div>
+
+            <div></div>
+            <div></div>
+            <div></div>
+            <div></div>
+            <div></div>
+        </div>
+
+    </div>
+
+    <!-- POPUP NOVO GASTO (mesma estrutura do popup de vendas) -->
+    <div id="aura">
+        <div id="aba1">
+
+            <div id="aba-cima">
+                <button type="button" id="btt-aba">
+                    <p id="seta-esquerda">←</p>
+                </button>
+            </div>
+
+            <div id="aba-meio">
+
+                <label class="gasto-campo campo-nome">
+                    Nome do gasto:
+                    <input type="text" class="gasto-input" id="gasto-nome">
+                </label>
+
+                <label class="gasto-campo campo-obs">
+                    Observação:
+                    <input type="text" class="gasto-input" id="gasto-obs">
+                </label>
+
+                <div class="gasto-selects">
+                    <label class="gasto-campo campo-tipo">
+                        Tipo:
+                        <select class="gasto-select" id="gasto-tipo">
+                            <option value="" selected></option>
+                            <option>Fixo</option>
+                            <option>Variável</option>
+                        </select>
+                    </label>
+
+                    <label class="gasto-campo campo-status">
+                        Status:
+                        <select class="gasto-select" id="gasto-status">
+                            <option value="" selected></option>
+                            <option>Pago</option>
+                            <option>Pendente</option>
+                        </select>
+                    </label>
+                </div>
+
+                <div class="gasto-rodape">
+                    <label class="gasto-campo campo-custo">
+                        Custo
+                        <input type="text" class="gasto-input" id="gasto-custo">
+                    </label>
+                </div>
+
+                <div id="aba-baixo">
+                    <button type="button" id="btt">
+                        <p id="paragrafo">→</p>
+                    </button>
+                </div>
+
+            </div>
+        </div>
+    </div>
+
+</body>
+
+</html>

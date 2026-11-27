@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CantinaControl</title>
+    <link rel="stylesheet" href="produtos.css">
+</head>
+
+<body>
+    <div class="menu-div">
+        <div class="search-easy">
+            <div class="easy1">
+                <div>Dashboard</div>
+            </div>
+
+            <div class="easy2" id="choosed-one">
+                <div>Produtos</div>
+            </div>
+
+            <div class="easy3">
+                <div>Vendas</div>
+            </div>
+
+            <div class="easy4">
+                <div>Gastos</div>
+            </div>
+
+            <div id="titulo">CantinaControl</div>
+            <div id="versao">V1.0</div>
+        </div>
+    </div>
+
+    <div class="divdireito">
+        <div class="divcima">
+            <div class="menu">
+                <div id="div1"></div>
+                <div id="div2"></div>
+                <div id="div3"></div>
+            </div>
+
+            <div>
+                <div id="botaodireito">
+                    <p id="produtomais">+ Produto</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="tabela-cabecalho">
+            <span>Produto</span>
+            <span>Categoria</span>
+            <span>Quantidade</span>
+            <span>Preço/un</span>
+            <span>Apagar/Editar</span>
+            <span>Status</span>
+        </div>
+
+        <div id="meio">
+            <div class="linha-produto">
+                <input type="text" class="campo">
+
+                <select class="campo campo-select">
+                    <option>Doce</option>
+                    <option>Salgado</option>
+                    <option>Bebida</option>
+                </select>
+
+                <input type="text" class="campo">
+                <input type="text" class="campo">
+
+                <div class="acoes">
+                    <img src="lixeira.png" alt="Apagar">
+                    <img src="editar.png" alt="Editar">
+                </div>
+
+                <select class="status-select">
+                    <option>Disponível</option>
+                    <option>Indisponível</option>
+                </select>
+            </div>
+
+            <div></div>
+            <div></div>
+            <div></div>
+            <div></div>
+            <div></div>
+        </div>
+    </div>
+
+    <div id="aura">
+        <div id="aba2">
+            <p id="ft-pdt">Foto Do Produto</p>
+
+            <div id="white-back">
+                <div id="gray">
+                    <span id="bx">Baixar</span>
+                    <img src="baixar.png" id="baixar" alt="Baixar imagem">
+                </div>
+            </div>
+
+            <div id="aba2-baixo">
+                <button id="btt2" type="button">
+                    <span>→</span>
+                </button>
+            </div>
+        </div>
+
+        <div id="aba1">
+            <div id="aba-cima">
+                <button id="btt-aba" type="button">
+                    <p id="seta-esquerda">←</p>
+                </button>
+            </div>
+
+            <div id="aba-meio">
+                <div>
+                    <div id="meio-1">
+                        <p>Nome do Produto:</p>
+                    </div>
+                    <div id="meio-2">
+                        <input type="text" id="name-product">
+                    </div>
+                </div>
+
+                <div id="junta-div2">
+                    <div id="meio-3">
+                        <p>Descrição:</p>
+                    </div>
+                    <div id="meio-4">
+                        <input type="text" id="name-description">
+                    </div>
+                </div>
+
+                <div>
+                    <div id="meio-5-centro">
+                        <div id="meio-5">
+                            <div class="divs">
+                                <p>Categoria:</p>
+                            </div>
+                            <div class="divs">
+                                <p id="status">Status:</p>
+                            </div>
+                            <div class="divs">
+                                <p>Quantidade:</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div id="meio-6-centro">
+                        <div id="meio-6">
+                            <div class="divs6">
+                                <select>
+                                    <option>Doce</option>
+                                    <option>Salgado</option>
+                                    <option>Bebida</option>
+                                </select>
+                            </div>
+
+                            <div class="divs6">
+                                <select>
+                                    <option>Indisponível</option>
+                                    <option>Disponível</option>
+                                </select>
+                            </div>
+
+                            <div class="divs6">
+                                <input type="number">
+                            </div>
+                        </div>
+
+                        <div>
+                            <div>
+                                <div id="meio-7">
+                                    <div class="divs6">
+                                        <p>Preço/un:</p>
+                                    </div>
+                                </div>
+                                <div id="meio-8">
+                                    <div class="divs6">
+                                        <input type="text">
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div id="aba-baixo">
+                <button id="btt" type="button">
+                    <p id="paragrafo">→</p>
+                </button>
+            </div>
+        </div>
+    </div>
+</body>
+
+</html>

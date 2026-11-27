@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#D45211">
+    <title>CantinaControl - Vendas</title>
+    <link rel="stylesheet" href="vendas.css">
+</head>
+
+<body>
+
+    <aside class="menu-div">
+        <nav class="search-easy" aria-label="Navegação principal">
+            <div class="easy1">
+                <div>Dashboard</div>
+            </div>
+
+            <div class="easy2">
+                <div>Produtos</div>
+            </div>
+
+            <div class="easy3" id="choosed-one" aria-current="page">
+                <div>Vendas</div>
+            </div>
+
+            <div class="easy4">
+                <div>Gastos</div>
+            </div>
+
+            <div id="titulo">CantinaControl</div>
+            <div id="versao">V1.0</div>
+        </nav>
+    </aside>
+
+    <main class="divdireito">
+
+        <header class="divcima">
+            <div class="menu">
+                <div id="div1"></div>
+                <div id="div2"></div>
+                <div id="div3"></div>
+            </div>
+
+            <div>
+                <button type="button" id="botaodireito" aria-controls="aura" aria-expanded="false">
+                    <span class="txt-desktop">+ Vendas</span>
+                    <span class="txt-mobile" id="produtomais">+ Nova venda</span>
+                </button>
+            </div>
+        </header>
+
+        <section class="area-vendas" aria-label="Lista de vendas">
+            <div class="tabela-cabecalho">
+                <span>Cliente</span>
+                <span>Valor</span>
+                <span>Status</span>
+                <span class="col-ver">Ver Produtos</span>
+            </div>
+
+            <div id="meio">
+                <div class="linha-venda">
+                    <label class="campo-grupo">
+                        <span class="campo-legenda">Cliente</span>
+                        <input type="text" class="campo" aria-label="Cliente" placeholder="Nome do cliente">
+                    </label>
+
+                    <label class="campo-grupo">
+                        <span class="campo-legenda">Valor</span>
+                        <input type="text" class="campo" aria-label="Valor da venda" inputmode="decimal" placeholder="R$ 0,00">
+                    </label>
+
+                    <label class="campo-grupo">
+                        <span class="campo-legenda">Status</span>
+                        <select class="status-select" aria-label="Status da venda">
+                            <option value="" selected>Selecione</option>
+                            <option>Pago</option>
+                            <option>Pendente</option>
+                        </select>
+                    </label>
+
+                    <div class="acoes-venda">
+                        <button type="button" class="btn-produtos">Produtos</button>
+                    </div>
+                </div>
+
+                <!-- Linhas decorativas exclusivas do PC (vendas) -->
+                <div class="linha-vazia-pc"></div>
+                <div class="linha-vazia-pc"></div>
+                <div class="linha-vazia-pc"></div>
+                <div class="linha-vazia-pc"></div>
+                <div class="linha-vazia-pc"></div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- POPUP NOVA VENDA -->
+    <div id="aura" aria-hidden="true">
+        <section id="aba1" role="dialog" aria-modal="true" aria-labelledby="titulo-modal">
+
+            <div id="aba-cima">
+                <button type="button" id="btt-aba" aria-label="Fechar formulário">
+                    <span id="seta-esquerda">←</span>
+                </button>
+                <h2 id="titulo-modal">Nova venda</h2>
+            </div>
+
+            <div id="aba-meio">
+
+                <div class="venda-titulos">
+                    <span class="titulo-prod-pc">Nome do produto:</span>
+                    <span class="titulo-prod-mob">Nome do produto</span>
+                    <span class="titulo-qtd-pc">Qtd</span>
+                    <span class="titulo-qtd-mob">Qtd.</span>
+                </div>
+
+                <div id="venda-lista">
+                    <div class="venda-item">
+                        <input type="text" class="venda-nome" aria-label="Nome do produto 1" placeholder="Nome do produto">
+                        <input type="number" class="venda-qtd" min="0" step="1" aria-label="Quantidade do produto 1" placeholder="0">
+                    </div>
+                    <div class="venda-item">
+                        <input type="text" class="venda-nome" aria-label="Nome do produto 2" placeholder="Nome do produto">
+                        <input type="number" class="venda-qtd" min="0" step="1" aria-label="Quantidade do produto 2" placeholder="0">
+                    </div>
+                    <div class="venda-item">
+                        <input type="text" class="venda-nome" aria-label="Nome do produto 3" placeholder="Nome do produto">
+                        <input type="number" class="venda-qtd" min="0" step="1" aria-label="Quantidade do produto 3" placeholder="0">
+                    </div>
+                    <div class="venda-item">
+                        <input type="text" class="venda-nome" aria-label="Nome do produto 4" placeholder="Nome do produto">
+                        <input type="number" class="venda-qtd" min="0" step="1" aria-label="Quantidade do produto 4" placeholder="0">
+                    </div>
+                    <div class="venda-item">
+                        <input type="text" class="venda-nome" aria-label="Nome do produto 5" placeholder="Nome do produto">
+                        <input type="number" class="venda-qtd" min="0" step="1" aria-label="Quantidade do produto 5" placeholder="0">
+                    </div>
+                    <div class="venda-item">
+                        <input type="text" class="venda-nome" aria-label="Nome do produto 6" placeholder="Nome do produto">
+                        <input type="number" class="venda-qtd" min="0" step="1" aria-label="Quantidade do produto 6" placeholder="0">
+                    </div>
+                </div>
+
+                <div class="venda-rodape">
+                    <label class="campo-status">
+                        Status
+                        <select class="venda-select" id="venda-status">
+                            <option value="" selected>Selecione</option>
+                            <option>Pago</option>
+                            <option>Pendente</option>
+                        </select>
+                    </label>
+
+                    <label class="campo-valor">
+                        Valor
+                        <input type="text" class="venda-valor" id="venda-valor" inputmode="decimal" placeholder="R$ 0,00">
+                    </label>
+                </div>
+
+                <div id="aba-baixo">
+                    <button type="button" id="btt" aria-label="Continuar">
+                        <span id="paragrafo">→</span>
+                    </button>
+                </div>
+
+            </div>
+        </section>
+    </div>
+
+    
+
+</body>
+
+</html>

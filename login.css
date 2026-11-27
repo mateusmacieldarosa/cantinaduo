@@ -1,0 +1,296 @@
+@import url('https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Inder&display=swap');
+
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+html,
+body {
+    width: 100%;
+    height: 100%;
+    overflow: hidden;
+}
+
+
+#divgrande {
+    display: flex;
+    width: 100%;
+    height: 100vh;
+    height: 100dvh;
+}
+
+
+#div1 {
+    background-color: #D45211;
+    width: 41.65%;
+    height: 100%;
+    position: relative;
+}
+
+#divcima {
+    height: 33.33%;
+    width: 100%;
+}
+
+#divmeio {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 33.33%;
+    width: 100%;
+}
+
+#divbaixo {
+    height: 33.34%;
+    width: 100%;
+}
+
+#cantinacontroltitulo {
+    width: 100%;
+    position: relative;
+    top: 8vh;
+    font-family: Inter;
+    font-weight: 800;
+    font-style: italic;
+    font-size: min(65px, 3.4vw, 7vh);
+    line-height: 100%;
+    text-align: center;
+    background-image: linear-gradient(to right, rgba(240, 218, 196, 1), rgba(191, 177, 177, 1));
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+}
+
+#imagemlogin {
+    width: min(300px, 16vw, 28vh);
+    height: min(300px, 16vw, 28vh);
+    object-fit: contain;
+    position: absolute;
+    transform: translateY(-30%);
+}
+
+#frasedivbaixo {
+    font-family: Inter;
+    font-weight: 800;
+    font-style: italic;
+    font-size: min(40px, 2.1vw, 4.2vh);
+    color: rgba(253, 247, 242, 1);
+    line-height: 100%;
+    text-align: left;
+    width: 90%;
+    position: absolute;
+    top: 60%;
+    left: 8%;
+}
+
+#versao {
+    font-family: Inder;
+    font-weight: 400;
+    font-size: min(24px, 2.5vh);
+    line-height: 100%;
+    color: rgba(255, 255, 255, 1);
+    position: absolute;
+    bottom: 10px;
+    right: 7%;
+}
+
+
+#divdireito {
+    flex: 1;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    background-color: #dddada;
+    text-align: center;
+}
+
+#divdireitocima {
+    height: 33.33%;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: flex-end;
+}
+
+#divdireitomeio {
+    height: 33.33%;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+#divdireitobaixo {
+    height: 33.34%;
+    width: min(448px, 80%);
+    align-self: center;
+    display: flex;
+    justify-content: flex-end;
+    align-items: flex-start;
+}
+
+#imgperfil {
+    width: min(300px, 28vh, 60%);
+    aspect-ratio: 1;
+    object-fit: cover;
+    border-radius: 100%;
+}
+
+#usuario,
+#senha {
+    width: min(448px, 80%);
+    text-align: left;
+    font-family: Inter;
+    font-weight: 500;
+    font-style: italic;
+    font-size: min(30px, 3.2vh);
+    line-height: 100%;
+    margin-top: 2.5vh;
+}
+
+#usuariotext,
+#senhatext {
+    width: min(448px, 80%);
+    height: min(57px, 6vh);
+    border-radius: 20px;
+    border: none;
+    margin-top: 1.5vh;
+    padding: 0 12px;
+    font-family: Inter;
+    font-size: min(35px, 3.6vh);
+}
+
+#btt {
+    width: min(128px, 30vw);
+    height: min(45px, 6vh);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-top-right-radius: 20px;
+    border-bottom-right-radius: 40px;
+    border-bottom-left-radius: 20px;
+    background: rgba(232, 115, 57, 1);
+    border: none;
+    cursor: pointer;
+}
+
+#btt2 {
+    font-family: Inter;
+    font-weight: 400;
+    font-size: min(48px, 5.5vh);
+    line-height: 100%;
+    color: rgba(255, 255, 255, 1);
+    position: relative;
+    bottom: 3px;
+}
+
+
+@media (max-width: 1200px) {
+
+    #frasedivbaixo {
+        font-size: min(28px, 2.4vw, 4vh);
+        width: 90%;
+        left: 7%;
+    }
+
+    #cantinacontroltitulo {
+        font-size: min(48px, 4vw, 7vh);
+    }
+
+}
+
+
+@media (max-width: 900px) and (orientation: portrait) {
+
+    #divgrande {
+        flex-direction: column;
+    }
+
+    #div1 {
+        width: 100%;
+        height: 36%;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        gap: 1.5vh;
+    }
+
+    #divcima,
+    #divmeio,
+    #divbaixo {
+        height: auto;
+    }
+
+    #cantinacontroltitulo {
+        top: 0;
+        font-size: min(48px, 9vw, 5vh);
+    }
+
+    #imagemlogin {
+        width: 14vh;
+        height: 14vh;
+        position: static;
+        transform: none;
+    }
+
+    #frasedivbaixo {
+        position: static;
+        width: 90%;
+        margin: 0 auto;
+        text-align: center;
+        font-size: min(24px, 4vw, 2.4vh);
+    }
+
+    #frasedivbaixo br {
+        display: none;
+    }
+
+    #versao {
+        bottom: 5px;
+        right: 10px;
+        font-size: 14px;
+    }
+
+    #divdireito {
+        width: 100%;
+        height: 64%;
+        flex: none;
+    }
+
+    #divdireitocima {
+        height: 36%;
+    }
+
+    #divdireitomeio {
+        height: 46%;
+    }
+
+    #divdireitobaixo {
+        height: 18%;
+        align-items: center;
+    }
+
+    #imgperfil {
+        width: min(200px, 19vh, 50%);
+    }
+
+}
+
+
+@media (max-width: 700px) {
+
+    #usuario,
+    #senha,
+    #usuariotext,
+    #senhatext,
+    #divdireitobaixo {
+        width: 85%;
+    }
+
+}
